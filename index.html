@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Albert Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<!-- 3D models -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<!-- Inline PDF viewer -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio · Selected work</div>
+    <h1 id="name"></h1>
+    <p class="headline" id="headline"></p>
+    <p class="intro" id="intro"></p>
+    <div class="contact" id="contact"></div>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="filters" id="filters" aria-label="Filter projects"></nav>
+  <section class="projects" id="projects"></section>
+</main>
+<footer>
+  <div class="wrap">© <span id="year"></span> <span id="footname"></span>. Models: drag to rotate, scroll to zoom.</div>
+</footer>
+<script src="projects.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
