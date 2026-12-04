@@ -11,7 +11,7 @@
   $("#headline").textContent = P.headline || "";
   $("#intro").textContent = P.intro || "";
   $("#contact").innerHTML =
-    (P.email ? `<span class="email">${esc(P.email)}</span>` : "") +
+    (P.email ? `<a class="email" href="mailto:${esc(P.email)}">${esc(P.email)}</a>` : "") +
     (P.links || []).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("");
   document.title = (P.name ? P.name + " · " : "") + "Portfolio";
   $("#year").textContent = new Date().getFullYear();
