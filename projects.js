@@ -9,7 +9,7 @@
     tools     software / hardware used
     tags      used for the filter buttons at the top
     summary   2 to 4 sentences: problem, what you did, result
-    media     list of files to show. type is one of:
+    media     list of files to show. Optional "label" sets the tab name. type is one of:
                 "image"  PNG, JPG or SVG diagram
                 "pdf"    PDF shown in an inline page viewer
                 "model"  3D model, GLB or glTF (convert STEP/STL first, see README)
@@ -18,45 +18,52 @@
 */
 window.PROJECTS = [
   {
-    id: "conveyor-diverter",
-    title: "Conveyor diverter cell",
-    year: "2023",
-    role: "Controls & mechanical design",
-    tools: "Allen-Bradley PLC, SolidWorks, AutoCAD Electrical",
-    tags: ["Automation", "Controls", "Mechanical"],
+    id: "carton-orientor",
+    title: "Ice cream carton orientor",
+    year: "2013",
+    role: "Mechanical design, panel build & commissioning",
+    tools: "SolidWorks, Allen-Bradley PLC, servo & HMI",
+    tags: ["Automation", "Mechanical", "Controls"],
     summary:
-      "Sample project. Designed a pneumatic diverter to split totes across two outbound lanes. Wrote the PLC sequence, sized the actuator and tuned the belt speed loop. Throughput went from 31 to 43 totes per minute with no jams across an 8 hour test.",
+      "Designed a servo-driven pusher and shuttle that turns ice cream cartons to the right orientation on a production line, with a stainless frame, belt tensioning, guarding and section conveyors. Produced the full drawing package and cut list for fabrication (9 assemblies, 70+ parts), then helped install and commission the machine and its control panel on site.",
     media: [
-      { type: "image", src: "assets/sample-control-diagram.svg", caption: "Belt speed control loop" },
-      { type: "pdf", src: "assets/sample-design-report.pdf", caption: "Design report, 2 pages" },
-      { type: "model", src: "assets/sample-bracket.glb", caption: "Actuator mounting bracket" }
+      { type: "image", label: "Render", src: "assets/work/orientor-render.jpg", caption: "SolidWorks render of the orientor frame and guarding" },
+      { type: "image", label: "Installed", src: "assets/work/orientor-installed.jpg", caption: "The machine installed on the line" },
+      { type: "image", label: "Servo", src: "assets/work/orientor-servo.jpg", caption: "Servo actuator driving the pusher" },
+      { type: "pdf", label: "Drawings", src: "assets/work/orientor-drawings.pdf", caption: "Drawing set excerpt, 5 sheets: assembly, framework and belt tensioning" },
+      { type: "image", label: "HMI", src: "assets/work/orientor-hmi.jpg", caption: "Operator HMI and controls" },
+      { type: "image", label: "Panel", src: "assets/work/orientor-panel.jpg", caption: "Control panel" }
     ]
   },
   {
-    id: "palletizing-cell",
-    title: "Robotic palletizing cell",
-    year: "2022",
-    role: "Cell layout & safety design",
-    tools: "FANUC ROBOGUIDE, AutoCAD",
-    tags: ["Automation", "Robotics"],
+    id: "reject-conveyor",
+    title: "Reject conveyor system",
+    year: "2013",
+    role: "Mechanical design & installation",
+    tools: "SolidWorks, AutoCAD",
+    tags: ["Automation", "Mechanical"],
     summary:
-      "Sample project. Laid out a two-pallet robotic cell with fencing, light curtains and an operator station. Checked robot reach and cycle time in simulation before ordering hardware.",
+      "Designed a reject station for a food processing line: a rodless air cylinder pusher that kicks rejected cases off the main line onto 24 inch and 82 inch reject conveyors. Detailed the frame, pusher, saddles, telescoping section, supports and walkways, plus the floor cut-outs for installation.",
     media: [
-      { type: "image", src: "assets/sample-cell-layout.svg", caption: "Cell plan view" }
+      { type: "image", label: "Installed", src: "assets/work/reject-conveyor-1.jpg", caption: "Rejector mounted along the main conveyor" },
+      { type: "pdf", label: "Drawings", src: "assets/work/reject-conveyor-drawings.pdf", caption: "Drawing set excerpt, 5 sheets: frame, pusher, saddle and cylinder mounts" },
+      { type: "image", label: "Detail", src: "assets/work/reject-conveyor-2.jpg", caption: "Pusher and cylinder mounts" },
+      { type: "image", label: "Structure", src: "assets/work/reject-conveyor-structure.jpg", caption: "Support structure and walkway" }
     ]
   },
   {
-    id: "fixture-design",
-    title: "Weld fixture redesign",
-    year: "2021",
-    role: "Mechanical design",
-    tools: "SolidWorks, GD&T",
-    tags: ["Mechanical", "Design"],
+    id: "rinse-tank",
+    title: "Rinse tank level control",
+    year: "2013",
+    role: "Mechanical & controls design, panel build",
+    tools: "SolidWorks, AutoCAD Electrical",
+    tags: ["Controls", "Mechanical"],
     summary:
-      "Sample project. Reworked a weld fixture to cut changeover time. Combined three brackets into one machined part and added quick-release clamps.",
+      "Designed a rinse tank hopper and the relay logic that keeps it filled: high and low level switches drive two control relays, and a selector switch chooses automatic fill or drain through a solenoid valve. Drew the wiring diagram and built the field control panel.",
     media: [
-      { type: "model", src: "assets/sample-bracket.glb", caption: "Bracket, drag to rotate" },
-      { type: "pdf", src: "assets/sample-design-report.pdf", caption: "Drawing package" }
+      { type: "image", label: "Panel", src: "assets/work/rinse-tank-panel.jpg", caption: "Field control panel as installed" },
+      { type: "image", label: "Wiring", src: "assets/work/rinse-tank-control-wiring.png", caption: "Level control ladder diagram" },
+      { type: "image", label: "Inside", src: "assets/work/rinse-tank-panel-inside.jpg", caption: "Panel interior" }
     ]
   }
 ];
@@ -69,7 +76,6 @@ window.PROFILE = {
     "I design machines and the controls that run them, from concept sketches and CAD through PLC code and commissioning. Below is a selection of past work with the diagrams, drawings and models behind it.",
   email: "you@example.com",
   links: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/" },
-    { label: "Résumé (PDF)", url: "assets/sample-design-report.pdf" }
+    { label: "LinkedIn", url: "https://www.linkedin.com/" }
   ]
 };
