@@ -28,6 +28,7 @@ window.PROJECTS = [
       "Designed a servo-driven pusher and shuttle that turns ice cream cartons to the right orientation on a production line, with a stainless frame, belt tensioning, guarding and section conveyors. Produced the full drawing package and cut list for fabrication (9 assemblies, 70+ parts), then helped install and commission the machine and its control panel on site.",
     media: [
       { type: "image", label: "Render", src: "assets/work/orientor-render.jpg", caption: "SolidWorks render of the orientor frame and guarding" },
+      { type: "model", label: "3D model", src: "assets/work/orientor.glb", caption: "Full assembly, drag to rotate (13 MB)" },
       { type: "image", label: "Installed", src: "assets/work/orientor-installed.jpg", caption: "The machine installed on the line" },
       { type: "image", label: "Servo", src: "assets/work/orientor-servo.jpg", caption: "Servo actuator driving the pusher" },
       { type: "pdf", label: "Drawings", src: "assets/work/orientor-drawings.pdf", caption: "Drawing set excerpt, 5 sheets: assembly, framework and belt tensioning" },
@@ -45,10 +46,7 @@ window.PROJECTS = [
     summary:
       "Designed a reject station for a food processing line: a rodless air cylinder pusher that kicks rejected cases off the main line onto 24 inch and 82 inch reject conveyors. Detailed the frame, pusher, saddles, telescoping section, supports and walkways, plus the floor cut-outs for installation.",
     media: [
-      { type: "image", label: "Installed", src: "assets/work/reject-conveyor-1.jpg", caption: "Rejector mounted along the main conveyor" },
-      { type: "pdf", label: "Drawings", src: "assets/work/reject-conveyor-drawings.pdf", caption: "Drawing set excerpt, 5 sheets: frame, pusher, saddle and cylinder mounts" },
-      { type: "image", label: "Detail", src: "assets/work/reject-conveyor-2.jpg", caption: "Pusher and cylinder mounts" },
-      { type: "image", label: "Structure", src: "assets/work/reject-conveyor-structure.jpg", caption: "Support structure and walkway" }
+      { type: "pdf", label: "Drawings", src: "assets/work/reject-conveyor-drawings.pdf", caption: "Drawing set excerpt, 5 sheets: frame, pusher, saddle and cylinder mounts" }
     ]
   },
   {
