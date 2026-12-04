@@ -49,7 +49,7 @@
         </div>
         <div class="sheet-media">
           <div class="tabs" role="tablist">${media
-            .map((m, j) => `<button class="tab" type="button" role="tab" aria-selected="${j === 0}" data-j="${j}">${LABEL[m.type] || m.type}</button>`)
+            .map((m, j) => `<button class="tab" type="button" role="tab" aria-selected="${j === 0}" data-j="${j}">${esc(m.label || LABEL[m.type] || m.type)}</button>`)
             .join("")}</div>
           <div class="stage"></div>
           <div class="caption"><span class="cap-text"></span><a class="cap-open" target="_blank" rel="noopener">Open file</a></div>
@@ -78,7 +78,7 @@
     if (m.type === "image") {
       const img = new Image();
       img.src = m.src;
-      img.alt = m.caption || "Diagram";
+      img.alt = m.caption || m.label || "Image";
       img.loading = "lazy";
       stage.appendChild(img);
     } else if (m.type === "model") {
