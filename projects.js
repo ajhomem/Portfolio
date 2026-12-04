@@ -74,8 +74,8 @@ window.PROFILE = {
   headline: "Automation & design engineer",
   intro:
     "I design machines and the controls that run them, from concept sketches and CAD through PLC code and commissioning. Below is a selection of past work with the diagrams, drawings and models behind it.",
-  email: "you@example.com",
+  email: "aj.homem@gmail.com",
   links: [
-    { label: "LinkedIn", url: "https://www.linkedin.com/" }
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/alberthomem/" }
   ]
 };
