@@ -28,6 +28,7 @@ window.PROJECTS = [
       "Designed a servo-driven pusher and shuttle that turns ice cream cartons to the right orientation on a production line, with a stainless frame, belt tensioning, guarding and section conveyors. Produced the full drawing package and cut list for fabrication (9 assemblies, 70+ parts), then helped install and commission the machine and its control panel on site.",
     media: [
       { type: "image", label: "Render", src: "assets/work/orientor-render.jpg", caption: "SolidWorks render of the orientor frame and guarding" },
+      { type: "model", label: "3D model", src: "assets/work/orientor.glb", caption: "Full assembly, drag to rotate (13 MB)" },
       { type: "image", label: "Installed", src: "assets/work/orientor-installed.jpg", caption: "The machine installed on the line" },
       { type: "image", label: "Servo", src: "assets/work/orientor-servo.jpg", caption: "Servo actuator driving the pusher" },
       { type: "pdf", label: "Drawings", src: "assets/work/orientor-drawings.pdf", caption: "Drawing set excerpt, 5 sheets: assembly, framework and belt tensioning" },
