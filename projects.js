@@ -21,14 +21,14 @@ window.PROJECTS = [
     id: "reindeer-lights",
     title: "Wireless reindeer light controller",
     year: "2026",
-    role: "Concept, hardware & software, built with AI pair programming",
+    role: "Idea, hardware & testing, code written with Claude (AI)",
     tools: "ESP32 (Arduino C++), ESP-NOW, Raspberry Pi, Python, HTML/JS, Claude (AI)",
     tags: ["Embedded", "Software", "Controls"],
     summary:
-      "A personal project to light a yard full of LED reindeer from one touchscreen. Each reindeer has an ESP32 driving an RGBW strip, and the boards form a self-routing ESP-NOW relay mesh, so a reindeer out of range is reached through its neighbours. A Raspberry Pi dashboard runs six effects in sync across every reindeer, shows the radio signal between boards, maps folded strips by tapping a reindeer drawing, and sends signed firmware updates over the mesh. I built it with Claude as an AI pair programmer: I set the goals, chose the hardware and tested every build on real boards, and Claude helped write the firmware, protocol and dashboard code, taking it from a blink test to a working system in about a week.",
+      "I wanted one touchscreen that could control all of our light-up reindeer, even though they're spread across a few different yards. Each reindeer has an ESP32 running an RGBW LED strip, and the boards pass messages along to each other, so a reindeer that's too far from the controller still gets its commands through the ones near it. The controller is a Raspberry Pi with a 7 inch touchscreen. From it I can change colors and effects and keep them in sync on every reindeer, see the signal strength between each board, map out where the strip runs on each reindeer, and push firmware updates without plugging anything in. I built this with Claude as my AI assistant. I came up with the idea, picked the hardware and tested everything on the real boards, and Claude wrote most of the code as I described what I wanted and what wasn't working. It went from a blink test to a working system in about a week.",
     media: [
       { type: "image", label: "Overview", src: "assets/work/reindeer-architecture.svg", caption: "System overview: Pi touchscreen, USB bridge and the reindeer relay mesh" },
-      { type: "image", label: "Dashboard", src: "assets/work/reindeer-dashboard.png", caption: "Home screen on the Pi's 7 inch display; Prancer is out of range and reached via Dancer" },
+      { type: "image", label: "Dashboard", src: "assets/work/reindeer-dashboard.png", caption: "Home screen on the Pi's 7 inch display; Prancer is out of range, so it gets its commands through Dancer" },
       { type: "image", label: "Controls", src: "assets/work/reindeer-controls.png", caption: "Per-reindeer color, RGBW sliders, effects, speed and brightness" },
       { type: "image", label: "Signal map", src: "assets/work/reindeer-network.png", caption: "Live signal between every pair of boards, weakest links listed first" },
       { type: "image", label: "Pixel map", src: "assets/work/reindeer-pixel-map.png", caption: "Mapping a folded strip by tapping each lit section on the reindeer outline" }
