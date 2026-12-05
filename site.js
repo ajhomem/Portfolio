@@ -43,8 +43,9 @@
     el.innerHTML = `
       <div class="sheet-body">
         <div class="sheet-text">
-          <h2>${esc(p.title)}</h2>
-          <p>${esc(p.summary)}</p>
+          <h2>${esc(p.title)}${p.status ? ` <span class="status">${esc(p.status)}</span>` : ""}</h2>
+          <p class="lead">${esc(p.summary)}</p>
+          ${(p.sections || []).map((x) => `<h3>${esc(x.heading)}</h3><p>${esc(x.text)}</p>`).join("")}
           <div class="tags">${(p.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         </div>
         <div class="sheet-media">
