@@ -18,6 +18,23 @@
 */
 window.PROJECTS = [
   {
+    id: "reindeer-lights",
+    title: "Wireless reindeer light controller",
+    year: "2026",
+    role: "Concept, hardware & software, built with AI pair programming",
+    tools: "ESP32 (Arduino C++), ESP-NOW, Raspberry Pi, Python, HTML/JS, Claude (AI)",
+    tags: ["Embedded", "Software", "Controls"],
+    summary:
+      "A personal project to light a yard full of LED reindeer from one touchscreen. Each reindeer has an ESP32 driving an RGBW strip, and the boards form a self-routing ESP-NOW relay mesh, so a reindeer out of range is reached through its neighbours. A Raspberry Pi dashboard runs six effects in sync across every reindeer, shows the radio signal between boards, maps folded strips by tapping a reindeer drawing, and sends signed firmware updates over the mesh. I built it with Claude as an AI pair programmer: I set the goals, chose the hardware and tested every build on real boards, and Claude helped write the firmware, protocol and dashboard code, taking it from a blink test to a working system in about a week.",
+    media: [
+      { type: "image", label: "Overview", src: "assets/work/reindeer-architecture.svg", caption: "System overview: Pi touchscreen, USB bridge and the reindeer relay mesh" },
+      { type: "image", label: "Dashboard", src: "assets/work/reindeer-dashboard.png", caption: "Home screen on the Pi's 7 inch display; Prancer is out of range and reached via Dancer" },
+      { type: "image", label: "Controls", src: "assets/work/reindeer-controls.png", caption: "Per-reindeer color, RGBW sliders, effects, speed and brightness" },
+      { type: "image", label: "Signal map", src: "assets/work/reindeer-network.png", caption: "Live signal between every pair of boards, weakest links listed first" },
+      { type: "image", label: "Pixel map", src: "assets/work/reindeer-pixel-map.png", caption: "Mapping a folded strip by tapping each lit section on the reindeer outline" }
+    ]
+  },
+  {
     id: "carton-orientor",
     title: "Ice cream carton orientor",
     year: "2013",
