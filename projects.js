@@ -46,6 +46,23 @@ window.PROJECTS = [
     ]
   },
   {
+    id: "deck-design",
+    title: "Backyard deck design",
+    year: "2026",
+    role: "CAD design & material estimate",
+    tools: "SolidWorks",
+    tags: ["Mechanical"],
+    summary:
+      "A side project helping a friend replace the deck at their rental. I modeled it in SolidWorks to compare materials and figure out exactly what to buy.",
+    sections: [
+      { heading: "The problem", text: "A friend fixing up their rental needed to replace the backyard deck. They were trying to decide between materials and wanted a realistic idea of what each would cost and look like before committing." },
+      { heading: "The idea", text: "Model the deck against the house in CAD, compare materials there, then pull the quantities and cost straight from the model." },
+      { heading: "The fix", text: "I built a SolidWorks assembly with a mock-up of the house, the structural lumber and the decking. We used it to compare options and went with composite decking so it would last as long as possible. I took the material list from the model and added a few extra boards as a margin." },
+      { heading: "Looking back", text: "The estimate came in really close, and the spare boards never got used. Honestly, SolidWorks was mostly an excuse to brush up on my CAD skills. There are better tools made just for deck design, but it was fun and it was accurate." }
+    ],
+    media: []
+  },
+  {
     id: "carton-orientor",
     title: "Ice cream carton orientor",
     year: "2013",
