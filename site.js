@@ -63,7 +63,7 @@
         <div><dt>Tools</dt><dd>${esc(p.tools)}</dd></div>
       </dl>`;
     list.appendChild(el);
-    if (!media.length) { $(".sheet-media", el).hidden = true; return; }
+    if (!media.length) { $(".sheet-media", el).hidden = true; el.classList.add("text-only"); return; }
     const show = (j) => {
       el.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", t.dataset.j == j));
       renderMedia($(".stage", el), media[j]);

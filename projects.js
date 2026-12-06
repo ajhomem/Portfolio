@@ -20,6 +20,24 @@
 */
 window.PROJECTS = [
   {
+    id: "flow-carts",
+    title: "Flow meter carts",
+    status: "Ongoing",
+    year: "2026",
+    role: "Concept, proposal & design",
+    tools: "Industrial sensing & controls, CAD",
+    tags: ["Automation", "Mechanical", "Controls"],
+    summary:
+      "Current work: a new generation of flow meter carts that I pitched to my employer. The first one is in daily use, and operators don't have to stand and watch every batch anymore.",
+    sections: [
+      { heading: "The problem", text: "The facility relied on expensive, aging flow meters on mobile carts. Replacing them would cost a lot without adding anything new, and since the meters only measured flow, operators had to stand by and watch every batch." },
+      { heading: "The idea", text: "I proposed building a new generation of meter carts around modern industrial sensing and controls. Start with an R&D cart to prove the concept, then move to purpose-built carts that are easier to move around." },
+      { heading: "The result", text: "The R&D cart is in daily use for batching, and it turned into a set-it-and-forget-it tool. Operators start a batch and go do other work. The meter on it costs a fraction of the units it replaces. The first rollout went over well, and a more compact cart design is next in line." },
+      { heading: "Looking back", text: "This one was about taking an idea to leadership, proving it with a working prototype, and iterating toward a production design." }
+    ],
+    media: []
+  },
+  {
     id: "reindeer-lights",
     title: "Reindeer light controller (ESP32)",
     status: "In progress",
