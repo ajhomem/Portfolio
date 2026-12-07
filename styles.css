@@ -33,7 +33,7 @@ body {
   font: 16px/1.6 var(--font-body);
 }
 .wrap {
-  max-width: 1040px;
+  max-width: 1280px;
   margin: 0 auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
@@ -75,20 +75,21 @@ a { color: var(--accent); }
 /* Project sheet */
 .projects { display: grid; gap: 32px; padding-bottom: 64px; }
 .sheet { background: var(--sheet); border: 1px solid var(--line); }
-.sheet-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 0; }
-.sheet-text { padding: 28px; border-right: 1px solid var(--line); min-width: 0; }
-.sheet-text h2 { font: 700 1.6rem/1.15 var(--font-display); margin: 0 0 12px; text-wrap: balance; }
+.sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; min-height: 76px; padding: 18px 28px; border-bottom: 1px solid var(--line); }
+.sheet-head h2 { font: 700 1.6rem/1.15 var(--font-display); margin: 0; text-wrap: balance; min-width: 0; }
+.sheet-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 0; border-top: 1px solid var(--line); }
+.sheet-text { padding: 24px 28px 28px; border-right: 1px solid var(--line); min-width: 0; }
 .sheet-text p { margin: 0 0 16px; }
 .sheet-text .lead { font-weight: 500; }
 .sheet-text h3 { font: 600 0.75rem/1 var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 20px 0 8px; }
-.status { display: inline-block; vertical-align: middle; font: 600 11px/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 5px 7px; margin-left: 6px; }
-.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.status { flex-shrink: 0; font: 600 11px/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 6px 8px; white-space: nowrap; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 24px; }
 .tag { font: 500 11px/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 5px 7px; }
 
 .sheet-media[hidden] { display: none; }
 .text-only .sheet-body { grid-template-columns: minmax(0, 1fr); }
-.text-only .sheet-text { max-width: 72ch; border-right: 0; }
-.sheet-media { min-width: 0; display: flex; flex-direction: column; position: sticky; top: 0; align-self: start; }
+.text-only .sheet-text { max-width: 80ch; border-right: 0; }
+.sheet-media { min-width: 0; display: flex; flex-direction: column; position: sticky; top: 0; align-self: start; background: var(--sheet); }
 .tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--line); }
 .tab {
   font: 500 12px/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase;
@@ -112,7 +113,8 @@ a { color: var(--accent); }
 .fallback { padding: 24px; color: #18212b; }
 
 /* Title block strip, styled like a drawing's title block */
-.titleblock { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+/* Same column widths on every card so the header fields line up down the page */
+.titleblock { display: grid; grid-template-columns: 120px 100px minmax(0, 1fr) minmax(0, 1.4fr); margin: 0; }
 .titleblock div { padding: 10px 16px; border-right: 1px solid var(--line); min-width: 0; }
 .titleblock div:last-child { border-right: 0; }
 .titleblock dt { font: 500 10px/1 var(--font-mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
@@ -124,6 +126,9 @@ footer { border-top: 1px solid var(--line); padding-block: 24px 40px; color: var
   .sheet-body { grid-template-columns: minmax(0, 1fr); }
   .sheet-media { position: static; }
   .sheet-text { border-right: 0; border-bottom: 1px solid var(--line); padding: 20px; }
+  .text-only .sheet-text { border-bottom: 0; }
+  .sheet-head { padding: 16px 20px; min-height: 0; align-items: flex-start; }
+  .sheet-head h2 { font-size: 1.4rem; }
   .titleblock { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .titleblock div:nth-child(2) { border-right: 0; }
   .titleblock div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
