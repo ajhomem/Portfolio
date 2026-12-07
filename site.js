@@ -41,9 +41,18 @@
     el.dataset.tags = (p.tags || []).join("|");
     const media = p.media || [];
     el.innerHTML = `
+      <header class="sheet-head">
+        <h2>${esc(p.title)}</h2>
+        ${p.status ? `<span class="status">${esc(p.status)}</span>` : ""}
+      </header>
+      <dl class="titleblock">
+        <div><dt>Project no.</dt><dd>PF-${String(i + 1).padStart(3, "0")}</dd></div>
+        <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
+        <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
+        <div><dt>Tools</dt><dd>${esc(p.tools)}</dd></div>
+      </dl>
       <div class="sheet-body">
         <div class="sheet-text">
-          <h2>${esc(p.title)}${p.status ? ` <span class="status">${esc(p.status)}</span>` : ""}</h2>
           <p class="lead">${esc(p.summary)}</p>
           ${(p.sections || []).map((x) => `<h3>${esc(x.heading)}</h3><p>${esc(x.text)}</p>`).join("")}
           <div class="tags">${(p.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
@@ -55,13 +64,7 @@
           <div class="stage"></div>
           <div class="caption"><span class="cap-text"></span><a class="cap-open" target="_blank" rel="noopener">Open file</a></div>
         </div>
-      </div>
-      <dl class="titleblock">
-        <div><dt>Project no.</dt><dd>PF-${String(i + 1).padStart(3, "0")}</dd></div>
-        <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
-        <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
-        <div><dt>Tools</dt><dd>${esc(p.tools)}</dd></div>
-      </dl>`;
+      </div>`;
     list.appendChild(el);
     if (!media.length) { $(".sheet-media", el).hidden = true; el.classList.add("text-only"); return; }
     const show = (j) => {
