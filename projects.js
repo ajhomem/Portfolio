@@ -20,24 +20,6 @@
 */
 window.PROJECTS = [
   {
-    id: "flow-carts",
-    title: "Flow meter carts",
-    status: "Ongoing",
-    year: "2026",
-    role: "Concept, proposal & design",
-    tools: "Industrial sensing & controls, CAD",
-    tags: ["Automation", "Mechanical", "Controls"],
-    summary:
-      "Current work: a new generation of flow meter carts that I pitched to my employer. The first one is in daily use, and operators don't have to stand and watch every batch anymore.",
-    sections: [
-      { heading: "The problem", text: "The facility relied on expensive, aging flow meters on mobile carts. Replacing them would cost a lot without adding anything new, and since the meters only measured flow, operators had to stand by and watch every batch." },
-      { heading: "The idea", text: "I proposed building a new generation of meter carts around modern industrial sensing and controls. Start with an R&D cart to prove the concept, then move to purpose-built carts that are easier to move around." },
-      { heading: "The result", text: "The R&D cart is in daily use for batching, and it turned into a set-it-and-forget-it tool. Operators start a batch and go do other work. The meter on it costs a fraction of the units it replaces. The first rollout went over well, and a more compact cart design is next in line." },
-      { heading: "Looking back", text: "This one was about taking an idea to leadership, proving it with a working prototype, and iterating toward a production design." }
-    ],
-    media: []
-  },
-  {
     id: "reindeer-lights",
     title: "Reindeer light controller (ESP32)",
     status: "In progress",
@@ -62,23 +44,6 @@ window.PROJECTS = [
       { type: "image", label: "Signal map", src: "assets/work/reindeer-network.png", caption: "Live signal between every pair of boards, weakest links listed first" },
       { type: "image", label: "Pixel map", src: "assets/work/reindeer-pixel-map.png", caption: "Mapping a folded strip by tapping each lit section on the reindeer outline" }
     ]
-  },
-  {
-    id: "deck-design",
-    title: "Backyard deck design",
-    year: "2026",
-    role: "CAD design & material estimate",
-    tools: "SolidWorks",
-    tags: ["Mechanical"],
-    summary:
-      "A side project helping a friend replace the deck at their rental. I modeled it in SolidWorks to compare materials and figure out exactly what to buy.",
-    sections: [
-      { heading: "The problem", text: "A friend fixing up their rental needed to replace the backyard deck. They were trying to decide between materials and wanted a realistic idea of what each would cost and look like before committing." },
-      { heading: "The idea", text: "Model the deck against the house in CAD, compare materials there, then pull the quantities and cost straight from the model." },
-      { heading: "The fix", text: "I built a SolidWorks assembly with a mock-up of the house, the structural lumber and the decking. We used it to compare options and went with composite decking so it would last as long as possible. I took the material list from the model and added a few extra boards as a margin." },
-      { heading: "Looking back", text: "The estimate came in really close, and the spare boards never got used. Honestly, SolidWorks was mostly an excuse to brush up on my CAD skills. There are better tools made just for deck design, but it was fun and it was accurate." }
-    ],
-    media: []
   },
   {
     id: "carton-orientor",
@@ -158,3 +123,45 @@ window.PROFILE = {
     { label: "LinkedIn", url: "https://www.linkedin.com/in/alberthomem/" }
   ]
 };
+
+/* PARKED: hidden until each has a render, photo or 3D model to show.
+   Rule: only publish projects that have at least one picture or model.
+   To bring it back, add media and move the entry into window.PROJECTS above.
+
+  {
+    id: "deck-design",
+    title: "Backyard deck design",
+    year: "2026",
+    role: "CAD design & material estimate",
+    tools: "SolidWorks",
+    tags: ["Mechanical"],
+    summary:
+      "A side project helping a friend replace the deck at their rental. I modeled it in SolidWorks to compare materials and figure out exactly what to buy.",
+    sections: [
+      { heading: "The problem", text: "A friend fixing up their rental needed to replace the backyard deck. They were trying to decide between materials and wanted a realistic idea of what each would cost and look like before committing." },
+      { heading: "The idea", text: "Model the deck against the house in CAD, compare materials there, then pull the quantities and cost straight from the model." },
+      { heading: "The fix", text: "I built a SolidWorks assembly with a mock-up of the house, the structural lumber and the decking. We used it to compare options and went with composite decking so it would last as long as possible. I took the material list from the model and added a few extra boards as a margin." },
+      { heading: "Looking back", text: "The estimate came in really close, and the spare boards never got used. Honestly, SolidWorks was mostly an excuse to brush up on my CAD skills. There are better tools made just for deck design, but it was fun and it was accurate." }
+    ],
+    media: []
+  },
+
+  {
+    id: "flow-carts",
+    title: "Flow meter carts",
+    status: "Ongoing",
+    year: "2026",
+    role: "Concept, proposal & design",
+    tools: "Industrial sensing & controls, CAD",
+    tags: ["Automation", "Mechanical", "Controls"],
+    summary:
+      "Current work: a new generation of flow meter carts that I pitched to my employer. The first one is in daily use, and operators don't have to stand and watch every batch anymore.",
+    sections: [
+      { heading: "The problem", text: "The facility relied on expensive, aging flow meters on mobile carts. Replacing them would cost a lot without adding anything new, and since the meters only measured flow, operators had to stand by and watch every batch." },
+      { heading: "The idea", text: "I proposed building a new generation of meter carts around modern industrial sensing and controls. Start with an R&D cart to prove the concept, then move to purpose-built carts that are easier to move around." },
+      { heading: "The result", text: "The R&D cart is in daily use for batching, and it turned into a set-it-and-forget-it tool. Operators start a batch and go do other work. The meter on it costs a fraction of the units it replaces. The first rollout went over well, and a more compact cart design is next in line." },
+      { heading: "Looking back", text: "This one was about taking an idea to leadership, proving it with a working prototype, and iterating toward a production design." }
+    ],
+    media: []
+  }
+*/
