@@ -117,7 +117,7 @@ window.PROFILE = {
   name: "Albert",
   headline: "Automation & design engineer",
   intro:
-    "I design machines and the controls that run them, from concept sketches and CAD through PLC code and commissioning. Below is a selection of past work with the diagrams, drawings and models behind it.",
+    "I design machines and the controls that run them, from concept sketches and CAD through PLC code and commissioning. This site is a look at some of the projects I've worked on, both past and current, with the drawings, photos and models behind them. It's a work in progress. A lot of my older designs and files are still spread across old drives, so I'll keep adding projects as I find them. If it looks a little light right now, that's why. It's not everything I've done, just what I've pulled together so far.",
   email: "aj.homem@gmail.com",
   links: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/alberthomem/" }
