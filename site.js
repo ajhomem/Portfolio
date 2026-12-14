@@ -54,7 +54,7 @@
       <div class="sheet-body">
         <div class="sheet-text">
           <p class="lead">${esc(p.summary)}</p>
-          ${(p.sections || []).map((x) => `<h3>${esc(x.heading)}</h3><p>${esc(x.text)}</p>`).join("")}
+          ${(p.sections || []).map((x) => `<h3>${esc(x.heading)}</h3>${x.text ? `<p>${esc(x.text)}</p>` : ""}${x.table ? tableHtml(x.table) : ""}`).join("")}
           <div class="tags">${(p.tags || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         </div>
         <div class="sheet-media">
@@ -77,6 +77,12 @@
     show(0);
   });
 
+  function tableHtml(t) {
+    const head = (t.head || []).map((h) => `<th scope="col">${esc(h)}</th>`).join("");
+    const rows = (t.rows || []).map((r) => `<tr>${r.map((c, k) => (k === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join("")}</tr>`).join("");
+    return `<div class="table-wrap"><table>${head ? `<thead><tr>${head}</tr></thead>` : ""}<tbody>${rows}</tbody></table></div>`;
+  }
+
   function renderMedia(stage, m) {
     stage.innerHTML = "";
     if (m.type === "image") {
@@ -90,6 +96,8 @@
       mv.setAttribute("src", m.src);
       mv.setAttribute("alt", m.caption || "3D model");
       mv.setAttribute("camera-controls", "");
+      mv.setAttribute("loading", "lazy");
+      mv.setAttribute("touch-action", "pan-y");
       mv.setAttribute("auto-rotate", "");
       mv.setAttribute("shadow-intensity", "1");
       mv.setAttribute("exposure", "1.1");

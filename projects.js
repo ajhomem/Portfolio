@@ -20,6 +20,40 @@
 */
 window.PROJECTS = [
   {
+    id: "flow-carts",
+    title: "Flow meter carts",
+    status: "Ongoing",
+    year: "2026",
+    role: "Concept, proposal & design",
+    tools: "SolidWorks, IFM sensors (IO-Link), PLC & touchscreen, automated valve",
+    tags: ["Automation", "Mechanical", "Controls"],
+    summary:
+      "Current work: I pitched a new generation of flow meter carts to my employer and designed three of them in SolidWorks. The R&D cart is built, tested and in daily use for batching. Operators start a batch and move on to other work instead of standing there watching it.",
+    sections: [
+      { heading: "The problem", text: "The facility I work at relied on expensive flow meters mounted on carts. Some are obsolete and will have to be replaced when they fail, at a high cost per unit and with nothing new for the money. They only measured flow, so operators had to stand by and watch every batched job, which ate up a lot of time." },
+      { heading: "The idea", text: "I brought a concept to my employer: build the meter carts around newer technology. An IFM flow meter that can also measure capacitance, at a fraction of the cost, so in theory it can pick up a change in product (water concentration) and close the valve on its own. A touchscreen and PLC with an automatic shut-off valve, so jobs are automated and monitored instead of watched. Remote monitoring over cellular, and one cart that can do different jobs through the screen. The plan was to start with an R&D cart to test and use the system, move to purpose-built carts for everyday use, and once the ergonomics are settled, rebuild the extruded aluminum frame in stainless steel as the standard." },
+      { heading: "The fix", text: "I designed three carts in SolidWorks (below). The operator enters a target volume on the touchscreen and presses start. The flow meter totalizes the flow, and the valve closes early by a preset offset that accounts for how long it physically takes to close, which keeps the batches accurate. All the components are IFM, talking over IO-Link, and a valve with position control and automatic shutoff handles accuracy and safety." },
+      { heading: "The three carts", table: {
+          head: ["Cart", "Status", "What it is"],
+          rows: [
+            ["R&D instrument cart", "Built and tested, in daily use for water batching", "Extruded aluminum frame on casters, with the touchscreen enclosure up top and the meter run across the middle. Sanitary tri-clamps and adapters take it from the cart's 2 inch system to the facility's 3 inch lines where needed."],
+            ["2 inch flow cart", "Design concept", "A slimmed-down, purpose-built cart that's easier to move around."],
+            ["3 inch flow meter cart", "Design concept, next in line", "Compact layout with a low center of gravity. This will be the final frame design no matter the pipe size."]
+          ]
+        } },
+      { heading: "Looking back", text: "The first cart has gone over really well, and there's a lot of interest in building more. It turned into a set-it-and-forget-it tool: operators enter a batch and go do other work, which was the whole point. A second accuracy test with product is under way, and its results will kick off the 3 inch cart. For me this one was about taking my own idea to leadership, proving it with a working prototype, and iterating toward a production design." }
+    ],
+    media: [
+      { type: "image", label: "Render", src: "assets/work/flow-cart-rnd-render.jpg", caption: "SolidWorks render of the R&D instrument cart" },
+      { type: "model", label: "3D: R&D cart", src: "assets/work/flow-cart-rnd.glb", caption: "R&D instrument cart, drag to rotate (4.2 MB, loads when you open this tab)" },
+      { type: "image", label: "Built", src: "assets/work/flow-cart-assembled.jpg", caption: "The R&D cart fully assembled, before it went out to the floor" },
+      { type: "image", label: "In use", src: "assets/work/flow-cart-in-use.jpg", caption: "The R&D cart hooked up and running a batch at the facility" },
+      { type: "model", label: "3D: 2 in concept", src: "assets/work/flow-cart-2in.glb", caption: "2 inch flow cart concept, drag to rotate (3.3 MB)" },
+      { type: "model", label: "3D: 3 in concept", src: "assets/work/flow-cart-3in.glb", caption: "3 inch flow meter cart concept, next in line (4.4 MB)" }
+    ]
+  },
+
+  {
     id: "reindeer-lights",
     title: "Reindeer light controller (ESP32)",
     status: "In progress",
@@ -38,11 +72,68 @@ window.PROJECTS = [
     media: [
       { type: "image", label: "Overview", src: "assets/work/reindeer-architecture.svg", caption: "System overview: Pi touchscreen, USB bridge and the reindeer relay mesh" },
       { type: "image", label: "On the bench", src: "assets/work/reindeer-pi-touchscreen-bench.jpg", caption: "The Pi touchscreen running the dashboard on my desk, next to an ESP32" },
+      { type: "image", label: "Controller board", src: "assets/work/reindeer-esp32-board-1.jpg", caption: "The LED controller board I soldered up on perfboard: level shifter for the LED data line, plus screw terminals for power and the strip" },
+      { type: "image", label: "Back side", src: "assets/work/reindeer-esp32-board-2.jpg", caption: "Underside of the board, hand-soldered traces" },
+      { type: "image", label: "With antenna", src: "assets/work/reindeer-esp32-board-3.jpg", caption: "The same board with an ESP32-32U and an external antenna for more range between yards" },
       { type: "image", label: "Breadboard", src: "assets/work/reindeer-breadboard-led-strip.jpg", caption: "Early test: one ESP32 on a breadboard driving an LED strip" },
       { type: "image", label: "Dashboard", src: "assets/work/reindeer-dashboard.png", caption: "Home screen on the Pi's 7 inch display; Prancer is out of range, so it gets its commands through Dancer" },
       { type: "image", label: "Controls", src: "assets/work/reindeer-controls.png", caption: "Per-reindeer color, RGBW sliders, effects, speed and brightness" },
       { type: "image", label: "Signal map", src: "assets/work/reindeer-network.png", caption: "Live signal between every pair of boards, weakest links listed first" },
       { type: "image", label: "Pixel map", src: "assets/work/reindeer-pixel-map.png", caption: "Mapping a folded strip by tapping each lit section on the reindeer outline" }
+    ]
+  },
+  {
+    id: "barcode-inspection",
+    title: "Barcode inspection and reject system",
+    year: "2017",
+    role: "Design, PLC programming, wiring & commissioning",
+    tools: "SolidWorks, Allen-Bradley PLC & HMI, Keyence barcode camera, encoders",
+    tags: ["Automation", "Mechanical", "Controls"],
+    summary:
+      "An automatic inspection and reject system for the end of a breakfast cookie packaging line. It checks every case for a bad barcode or an open flap and pushes the failures off before they jam the next machine. I designed, programmed, wired and commissioned it in about three months.",
+    sections: [
+      { heading: "The problem", text: "The customer had two problems at the end of their line. Bad barcodes were a quality issue: someone had to stand and watch for them, and they often got missed. Open flaps on the cases were the bigger problem for production, because a case with an open flap would jam the downstream equipment if nobody caught it." },
+      { heading: "The idea", text: "An inspection and reject system that checks every case automatically and pulls out anything with a bad barcode or an open flap before it reaches the rest of the line, so nobody has to stand there watching." },
+      { heading: "The fix", text: "A Keyence barcode camera read and verified each code as cases passed over an inspection belt. For open flaps, a photo-eye under the middle of the belt measured each case's length, and a set of photo-eyes on each side checked whether a flap stuck out past the edge of the case. Two encoders, one on the inspection belt and one on the reject belt, tracked each case's position and pass/fail status from the inspection point to the reject point. An air cylinder on a small linear rail pushed failed cases off the line. An Allen-Bradley PLC and HMI ran the whole thing." },
+      { heading: "Looking back", text: "It worked. It caught bad codes and open flaps automatically and cut down on line downtime, though I don't have specific numbers. The biggest challenge was the schedule: I had to develop the entire project in about three months to make a December install. And the inspection belts were a pain to replace. If I did it again, I'd put more effort into making them easy to service." }
+    ],
+    media: [
+      { type: "image", label: "CAD", src: "assets/work/barcode-cad-model.jpg", caption: "SolidWorks model of the inspection and reject conveyor" },
+      { type: "image", label: "CAD overview", src: "assets/work/barcode-cad-laptop.jpg", caption: "The full assembly in SolidWorks during the design" },
+      { type: "image", label: "CAD detail", src: "assets/work/barcode-cad-detail.jpg", caption: "Detail of the side plate, linear rail and belt drive" },
+      { type: "image", label: "Frame 1", src: "assets/work/barcode-frame-build-1.jpg", caption: "Frame build in the shop" },
+      { type: "image", label: "Frame 2", src: "assets/work/barcode-frame-build-2.jpg", caption: "Inspection belt module going into the frame" },
+      { type: "image", label: "Frame 3", src: "assets/work/barcode-frame-build-3.jpg", caption: "Frame with the drive motor mounted" },
+      { type: "image", label: "Belts", src: "assets/work/barcode-inspection-belts.jpg", caption: "Inspection belts in the shop, before the camera and sensors went on" },
+      { type: "image", label: "Underside", src: "assets/work/barcode-reject-underside.jpg", caption: "Underside of the reject conveyor" },
+      { type: "image", label: "Sensor mount", src: "assets/work/barcode-sensor-mount.jpg", caption: "Photo-eye on its adjustable mount" }
+    ]
+  },
+  {
+    id: "parallel-line-merge",
+    title: "Parallel line merge",
+    year: "2017",
+    role: "Mechanical design & PLC programming",
+    tools: "SolidWorks, Allen-Bradley CompactLogix, LinMot linear servo, photo-eyes",
+    tags: ["Automation", "Mechanical", "Controls"],
+    summary:
+      "A filler was added to a packaging line, and its boxes had to merge into the main line in the same orientation, at up to 18 packages a minute. I designed custom sloped conveyors and a compact servo pusher to merge the two lines without turning the boxes, and programmed the controls.",
+    sections: [
+      { heading: "The problem", text: "The customer added a filler to an existing packaging line, so a second stream of boxes had to join the main line. The boxes from the new filler had to get over to the main line and merge into it in the same orientation as the boxes already on it. The line ran about 12 packages a minute on average, with a max of 18." },
+      { heading: "The idea", text: "I proposed custom sloped conveyors to carry boxes from the new filler over to the main line, and a small pusher to merge the two lines without turning the boxes." },
+      { heading: "The fix", text: "I designed the custom sloped conveyors and their parts (the 90 degree section was the one piece I didn't design), plus the pusher assembly, its stand and the guarding. A LinMot linear servo pushes each box into a staging spot beside the main line, and when a gap opens up on the main line, it pushes the box into the gap, so it joins without turning. Photo-eyes at the entrance, the exit and the push zone find the gaps and also catch jams. I programmed it on a small Allen-Bradley CompactLogix processor." },
+      { heading: "Looking back", text: "It did exactly what it needed to do. It wasn't overly complex, and it merged the lines reliably. We did add a leg to the pusher assembly after install to make it more stable. If I did it again, I'd tie the pusher into the conveyor frame from the start." }
+    ],
+    media: [
+      { type: "image", label: "Installed", src: "assets/work/parallel-merge-08.jpg", caption: "The sloped conveyors installed on the line" },
+      { type: "image", label: "Curve", src: "assets/work/parallel-merge-09.jpg", caption: "Sloped curve carrying boxes from the new filler" },
+      { type: "image", label: "Run to merge", src: "assets/work/parallel-merge-10.jpg", caption: "The conveyor run toward the main line" },
+      { type: "image", label: "Pusher", src: "assets/work/parallel-merge-05.jpg", caption: "Merge pusher assembly on the bench during the build" },
+      { type: "image", label: "Slope joint", src: "assets/work/parallel-merge-01.jpg", caption: "Adjustable pivot plate where the conveyor changes slope" },
+      { type: "image", label: "Joint installed", src: "assets/work/parallel-merge-16.jpg", caption: "The pivot joint installed, with the belt running over it" },
+      { type: "image", label: "Fit-up", src: "assets/work/parallel-merge-03.jpg", caption: "Marking and fitting the side frames during the build" },
+      { type: "image", label: "Detail", src: "assets/work/parallel-merge-04.jpg", caption: "Side frame detail during fit-up" },
+      { type: "image", label: "Sections", src: "assets/work/parallel-merge-02.jpg", caption: "Two conveyor sections bolted together" }
     ]
   },
   {
@@ -109,6 +200,27 @@ window.PROJECTS = [
       { type: "image", label: "Wiring", src: "assets/work/rinse-tank-control-wiring.png", caption: "Level control ladder diagram" },
       { type: "image", label: "Inside", src: "assets/work/rinse-tank-panel-inside.jpg", caption: "Panel interior" }
     ]
+  },
+  {
+    id: "deck-design",
+    title: "Back patio deck design",
+    year: "2026",
+    role: "CAD design & material estimate",
+    tools: "SolidWorks",
+    tags: ["Mechanical"],
+    summary:
+      "A side project helping a friend replace the back patio deck at their rental property. I modeled it in SolidWorks to compare materials and figure out exactly what to buy.",
+    sections: [
+      { heading: "The problem", text: "A friend fixing up their rental needed to replace the back patio deck. They were trying to decide between materials and wanted a realistic idea of what each would cost and look like before committing." },
+      { heading: "The idea", text: "Model the deck against the house in CAD, compare materials there, then pull the quantities and cost straight from the model." },
+      { heading: "The fix", text: "I built a SolidWorks assembly with a mock-up of the house, the structural lumber and the decking. We used it to compare options and went with composite decking so it would last as long as possible. I took the material list from the model and added a few extra boards as a margin." },
+      { heading: "Looking back", text: "The estimate came in really close, and the spare boards never got used. Honestly, SolidWorks was mostly an excuse to brush up on my CAD skills. There are better tools made just for deck design, but it was fun and it was accurate." }
+    ],
+    media: [
+      { type: "image", label: "Framing model", src: "assets/work/deck-framing-model.jpg", caption: "The framing in SolidWorks, modeled against a mock-up of the house" },
+      { type: "image", label: "Framing", src: "assets/work/deck-framing.jpg", caption: "The framing going in, with the first composite boards down" },
+      { type: "image", label: "Finished", src: "assets/work/deck-finished.jpg", caption: "The finished deck and steps" }
+    ]
   }
 ];
 
@@ -123,45 +235,3 @@ window.PROFILE = {
     { label: "LinkedIn", url: "https://www.linkedin.com/in/alberthomem/" }
   ]
 };
-
-/* PARKED: hidden until each has a render, photo or 3D model to show.
-   Rule: only publish projects that have at least one picture or model.
-   To bring it back, add media and move the entry into window.PROJECTS above.
-
-  {
-    id: "deck-design",
-    title: "Backyard deck design",
-    year: "2026",
-    role: "CAD design & material estimate",
-    tools: "SolidWorks",
-    tags: ["Mechanical"],
-    summary:
-      "A side project helping a friend replace the deck at their rental. I modeled it in SolidWorks to compare materials and figure out exactly what to buy.",
-    sections: [
-      { heading: "The problem", text: "A friend fixing up their rental needed to replace the backyard deck. They were trying to decide between materials and wanted a realistic idea of what each would cost and look like before committing." },
-      { heading: "The idea", text: "Model the deck against the house in CAD, compare materials there, then pull the quantities and cost straight from the model." },
-      { heading: "The fix", text: "I built a SolidWorks assembly with a mock-up of the house, the structural lumber and the decking. We used it to compare options and went with composite decking so it would last as long as possible. I took the material list from the model and added a few extra boards as a margin." },
-      { heading: "Looking back", text: "The estimate came in really close, and the spare boards never got used. Honestly, SolidWorks was mostly an excuse to brush up on my CAD skills. There are better tools made just for deck design, but it was fun and it was accurate." }
-    ],
-    media: []
-  },
-
-  {
-    id: "flow-carts",
-    title: "Flow meter carts",
-    status: "Ongoing",
-    year: "2026",
-    role: "Concept, proposal & design",
-    tools: "Industrial sensing & controls, CAD",
-    tags: ["Automation", "Mechanical", "Controls"],
-    summary:
-      "Current work: a new generation of flow meter carts that I pitched to my employer. The first one is in daily use, and operators don't have to stand and watch every batch anymore.",
-    sections: [
-      { heading: "The problem", text: "The facility relied on expensive, aging flow meters on mobile carts. Replacing them would cost a lot without adding anything new, and since the meters only measured flow, operators had to stand by and watch every batch." },
-      { heading: "The idea", text: "I proposed building a new generation of meter carts around modern industrial sensing and controls. Start with an R&D cart to prove the concept, then move to purpose-built carts that are easier to move around." },
-      { heading: "The result", text: "The R&D cart is in daily use for batching, and it turned into a set-it-and-forget-it tool. Operators start a batch and go do other work. The meter on it costs a fraction of the units it replaces. The first rollout went over well, and a more compact cart design is next in line." },
-      { heading: "Looking back", text: "This one was about taking an idea to leadership, proving it with a working prototype, and iterating toward a production design." }
-    ],
-    media: []
-  }
-*/
