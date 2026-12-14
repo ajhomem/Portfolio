@@ -1,7 +1,8 @@
 /* Renders the profile and projects from projects.js. You normally don't need to edit this file. */
 (function () {
   const P = window.PROFILE || {};
-  const projects = window.PROJECTS || [];
+  // Newest first: sort by project number (PF-YYNNN), highest first. Projects without one keep their place at the end.
+  const projects = (window.PROJECTS || []).slice().sort((a, b) => String(b.no || "").localeCompare(String(a.no || "")));
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const LABEL = { image: "Diagram", pdf: "PDF", model: "3D model" };
@@ -46,7 +47,7 @@
         ${p.status ? `<span class="status">${esc(p.status)}</span>` : ""}
       </header>
       <dl class="titleblock">
-        <div><dt>Project no.</dt><dd>PF-${String(i + 1).padStart(3, "0")}</dd></div>
+        <div><dt>Project no.</dt><dd>${esc(p.no || "")}</dd></div>
         <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
         <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
         <div><dt>Tools</dt><dd>${esc(p.tools)}</dd></div>

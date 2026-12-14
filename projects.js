@@ -3,6 +3,7 @@
 
   Each project has:
     id        short name with no spaces, used in links (#conveyor-diverter)
+    no        project number PF-YYNNN: year built + build order that year (PF-26001 = first of 2026)
     title     project name
     year      when you did it
     role      what you did
@@ -21,6 +22,7 @@
 window.PROJECTS = [
   {
     id: "flow-carts",
+    no: "PF-26001",
     title: "Flow meter carts",
     status: "In progress",
     year: "2026",
@@ -55,6 +57,7 @@ window.PROJECTS = [
 
   {
     id: "reindeer-lights",
+    no: "PF-26003",
     title: "Wireless reindeer light controller",
     status: "In progress",
     year: "2026",
@@ -81,6 +84,7 @@ window.PROJECTS = [
   },
   {
     id: "deck-design",
+    no: "PF-26002",
     title: "Back patio deck design",
     year: "2026",
     role: "CAD design & material estimate",
@@ -102,6 +106,7 @@ window.PROJECTS = [
   },
   {
     id: "barcode-inspection",
+    no: "PF-17002",
     title: "Barcode inspection and reject system",
     year: "2017",
     role: "Design, PLC programming, wiring & commissioning",
@@ -127,6 +132,7 @@ window.PROJECTS = [
   },
   {
     id: "parallel-line-merge",
+    no: "PF-17001",
     title: "Parallel line merge",
     year: "2017",
     role: "Mechanical design & PLC programming",
@@ -150,6 +156,7 @@ window.PROJECTS = [
   },
   {
     id: "carton-orientor",
+    no: "PF-13001",
     title: "Ice cream carton orientor",
     year: "2013",
     role: "Mechanical design, panel build & commissioning",
@@ -175,6 +182,7 @@ window.PROJECTS = [
   },
   {
     id: "reject-conveyor",
+    no: "PF-13002",
     title: "Reject conveyor",
     year: "2013",
     role: "Project manager & mechanical design",
@@ -194,6 +202,7 @@ window.PROJECTS = [
   },
   {
     id: "rinse-tank",
+    no: "PF-13003",
     title: "Rinse tank hopper controls",
     year: "2013",
     role: "Electrical schematics",
