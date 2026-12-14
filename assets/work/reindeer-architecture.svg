@@ -49,6 +49,6 @@
     <text x="60" y="408">• Drives a WS2814 RGBW strip, 6 synced effects, ~12 A software current cap</text>
     <text x="60" y="432">• Identified by MAC; name, pixel count, color order and pixel map saved on-board</text>
     <text x="60" y="456">• Signed over-the-air updates through the mesh, SHA-256 check, auto-rollback</text>
-    <text x="60" y="480">• Reports status + neighbour signal so the Pi can draw the network</text>
+    <text x="60" y="480">• Reports status + neighbor signal so the Pi can draw the network</text>
   </g>
 </svg>

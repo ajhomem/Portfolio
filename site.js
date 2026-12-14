@@ -72,6 +72,7 @@
       renderMedia($(".stage", el), media[j]);
       $(".cap-text", el).textContent = media[j].caption || "";
       $(".cap-open", el).href = media[j].src;
+      $(".cap-open", el).hidden = media[j].type === "pdf";
     };
     $(".tabs", el).addEventListener("click", (e) => { const t = e.target.closest(".tab"); if (t) show(+t.dataset.j); });
     show(0);
@@ -85,6 +86,7 @@
 
   function renderMedia(stage, m) {
     stage.innerHTML = "";
+    stage.classList.toggle("is-image", m.type === "image");
     if (m.type === "image") {
       const img = new Image();
       img.src = m.src;
