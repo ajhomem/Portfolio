@@ -98,15 +98,16 @@ window.PROJECTS = [
       { heading: "Looking back", text: "It worked. It caught bad codes and open flaps automatically and cut down on line downtime, though I don't have specific numbers. The biggest challenge was the schedule: I had to develop the entire project in about three months to make a December install. And the inspection belts were a pain to replace. If I did it again, I'd put more effort into making them easy to service." }
     ],
     media: [
-      { type: "image", label: "CAD", src: "assets/work/barcode-cad-model.jpg", caption: "SolidWorks model of the inspection and reject conveyor" },
-      { type: "image", label: "CAD overview", src: "assets/work/barcode-cad-laptop.jpg", caption: "The full assembly in SolidWorks during the design" },
-      { type: "image", label: "CAD detail", src: "assets/work/barcode-cad-detail.jpg", caption: "Detail of the side plate, linear rail and belt drive" },
       { type: "image", label: "Frame 1", src: "assets/work/barcode-frame-build-1.jpg", caption: "Frame build in the shop" },
       { type: "image", label: "Frame 2", src: "assets/work/barcode-frame-build-2.jpg", caption: "Inspection belt module going into the frame" },
       { type: "image", label: "Frame 3", src: "assets/work/barcode-frame-build-3.jpg", caption: "Frame with the drive motor mounted" },
+      { type: "image", label: "CAD", src: "assets/work/barcode-cad-model.jpg", caption: "SolidWorks model of the inspection and reject conveyor. Photo of my screen from my camera roll while I was designing it. I'm still looking for the original CAD files." },
+      { type: "image", label: "CAD overview", src: "assets/work/barcode-cad-laptop.jpg", caption: "The full assembly in SolidWorks. Photo of my screen from my camera roll while I was designing it. I'm still looking for the original CAD files." },
+      { type: "image", label: "CAD sensor mounting", src: "assets/work/barcode-cad-detail.jpg", caption: "CAD detail of the sensor mounting on the side plate. Also a camera roll photo of my screen." },
       { type: "image", label: "Belts", src: "assets/work/barcode-inspection-belts.jpg", caption: "Inspection belts in the shop, before the camera and sensors went on" },
       { type: "image", label: "Underside", src: "assets/work/barcode-reject-underside.jpg", caption: "Underside of the reject conveyor" },
-      { type: "image", label: "Sensor mount", src: "assets/work/barcode-sensor-mount.jpg", caption: "Photo-eye on its adjustable mount" }
+      { type: "image", label: "Sensor mount", src: "assets/work/barcode-sensor-mount.jpg", caption: "Photo-eye on its adjustable mount" },
+      { type: "image", label: "Control panel", src: "assets/work/barcode-control-panel.jpg", caption: "The control panel I wired: Allen-Bradley controls, two PowerFlex drives for the belts, and an Ethernet switch" }
     ]
   },
   {
@@ -126,14 +127,10 @@ window.PROJECTS = [
     ],
     media: [
       { type: "image", label: "Installed", src: "assets/work/parallel-merge-08.jpg", caption: "The sloped conveyors installed on the line" },
-      { type: "image", label: "Curve", src: "assets/work/parallel-merge-09.jpg", caption: "Sloped curve carrying boxes from the new filler" },
       { type: "image", label: "Run to merge", src: "assets/work/parallel-merge-10.jpg", caption: "The conveyor run toward the main line" },
       { type: "image", label: "Pusher", src: "assets/work/parallel-merge-05.jpg", caption: "Merge pusher assembly on the bench during the build" },
       { type: "image", label: "Slope joint", src: "assets/work/parallel-merge-01.jpg", caption: "Adjustable pivot plate where the conveyor changes slope" },
-      { type: "image", label: "Joint installed", src: "assets/work/parallel-merge-16.jpg", caption: "The pivot joint installed, with the belt running over it" },
-      { type: "image", label: "Fit-up", src: "assets/work/parallel-merge-03.jpg", caption: "Marking and fitting the side frames during the build" },
-      { type: "image", label: "Detail", src: "assets/work/parallel-merge-04.jpg", caption: "Side frame detail during fit-up" },
-      { type: "image", label: "Sections", src: "assets/work/parallel-merge-02.jpg", caption: "Two conveyor sections bolted together" }
+      { type: "image", label: "Joint installed", src: "assets/work/parallel-merge-16.jpg", caption: "The pivot joint installed, with the belt running over it" }
     ]
   },
   {
