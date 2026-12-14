@@ -73,11 +73,8 @@ window.PROJECTS = [
       { type: "image", label: "On the bench", src: "assets/work/reindeer-pi-touchscreen-bench.jpg", caption: "The Pi touchscreen running the dashboard on my desk, next to an ESP32" },
       { type: "image", label: "Overview", src: "assets/work/reindeer-architecture.svg", caption: "System overview: Pi touchscreen, USB bridge and the reindeer relay mesh" },
       { type: "image", label: "Controller board", src: "assets/work/reindeer-esp32-board-1.jpg", caption: "The LED controller board I soldered up on perfboard: level shifter for the LED data line, plus screw terminals for power and the strip" },
-      { type: "image", label: "Underside", src: "assets/work/reindeer-esp32-board-2.jpg", caption: "Underside of the board, hand-soldered traces" },
       { type: "image", label: "Antenna", src: "assets/work/reindeer-esp32-board-3.jpg", caption: "The same board with an ESP32-32U and an external antenna for more range between yards" },
-      { type: "image", label: "Breadboard", src: "assets/work/reindeer-breadboard-led-strip.jpg", caption: "Early test: one ESP32 on a breadboard driving an LED strip" },
       { type: "image", label: "Dashboard", src: "assets/work/reindeer-dashboard.png", caption: "Home screen on the Pi's 7 inch display; Prancer is out of range, so it gets its commands through Dancer" },
-      { type: "image", label: "Controls", src: "assets/work/reindeer-controls.png", caption: "Per-reindeer color, RGBW sliders, effects, speed and brightness" },
       { type: "image", label: "Signal map", src: "assets/work/reindeer-network.png", caption: "Live signal between every pair of boards, weakest links listed first" },
       { type: "image", label: "Pixel map", src: "assets/work/reindeer-pixel-map.png", caption: "Mapping a folded strip by tapping each lit section on the reindeer outline" }
     ]
@@ -121,11 +118,8 @@ window.PROJECTS = [
     media: [
       { type: "image", label: "Frame build", src: "assets/work/barcode-frame-build-1.jpg", caption: "Frame build in the shop" },
       { type: "image", label: "Belt module", src: "assets/work/barcode-frame-build-2.jpg", caption: "Inspection belt module going into the frame" },
-      { type: "image", label: "Drive", src: "assets/work/barcode-frame-build-3.jpg", caption: "Frame with the drive motor mounted" },
       { type: "image", label: "CAD", src: "assets/work/barcode-cad-model.jpg", caption: "SolidWorks model of the inspection and reject conveyor (photo of my screen, original CAD files still being tracked down)" },
-      { type: "image", label: "CAD assembly", src: "assets/work/barcode-cad-laptop.jpg", caption: "The full assembly in SolidWorks (photo of my screen)" },
       { type: "image", label: "CAD detail", src: "assets/work/barcode-cad-detail.jpg", caption: "Sensor mounting on the side plate (photo of my screen)" },
-      { type: "image", label: "Belts", src: "assets/work/barcode-inspection-belts.jpg", caption: "Inspection belts in the shop, before the camera and sensors went on" },
       { type: "image", label: "Underside", src: "assets/work/barcode-reject-underside.jpg", caption: "Underside of the reject conveyor" },
       { type: "image", label: "Sensor mount", src: "assets/work/barcode-sensor-mount.jpg", caption: "Photo-eye on its adjustable mount" },
       { type: "image", label: "Panel", src: "assets/work/barcode-control-panel.jpg", caption: "The control panel I wired: Allen-Bradley controls, two PowerFlex drives for the belts, and an Ethernet switch" }
@@ -224,7 +218,7 @@ window.PROJECTS = [
 
 /* About you: shown in the header. */
 window.PROFILE = {
-  name: "Albert",
+  name: "Albert Homem",
   headline: "Automation & design engineer",
   intro:
     "I\'m passionate about machine design and the control systems that run them, from concept sketches and CAD through PLC code and commissioning. This site is a look at some of the projects I\'ve worked on, both past and current, with the drawings, photos and models behind them. It\'s a work in progress. A lot of my older designs and files are still spread across old drives, so I\'ll keep adding projects as I find them.",
